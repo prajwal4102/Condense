@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+control/slow_riders.txt
+*.log
